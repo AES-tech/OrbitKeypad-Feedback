@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21",
+  "packs": [
+    {
+      "code": "fr",
+      "nativeName": "Fran\u00e7ais",
+      "isRtl": false,
+      "shortBadge": "FR",
+      "sizeKb": 11,
+      "version": 1,
+      "file": "fr.json"
+    },
+    {
+      "code": "de",
+      "nativeName": "Deutsch",
+      "isRtl": false,
+      "shortBadge": "DE",
+      "sizeKb": 12,
+      "version": 1,
+      "file": "de.json"
+    },
+    {
+      "code": "es",
+      "nativeName": "Espa\u00f1ol",
+      "isRtl": false,
+      "shortBadge": "ES",
+      "sizeKb": 12,
+      "version": 1,
+      "file": "es.json"
+    },
+    {
+      "code": "tr",
+      "nativeName": "T\u00fcrk\u00e7e",
+      "isRtl": false,
+      "shortBadge": "TR",
+      "sizeKb": 14,
+      "version": 1,
+      "file": "tr.json"
+    },
+    {
+      "code": "fa",
+      "nativeName": "\u0641\u0627\u0631\u0633\u06cc",
+      "isRtl": true,
+      "shortBadge": "\u0641\u0627",
+      "sizeKb": 14,
+      "version": 1,
+      "file": "fa.json"
+    },
+    {
+      "code": "ur",
+      "nativeName": "\u0627\u0631\u062f\u0648",
+      "isRtl": true,
+      "shortBadge": "\u0627\u0631",
+      "sizeKb": 12,
+      "version": 1,
+      "file": "ur.json"
+    }
+  ]
+}

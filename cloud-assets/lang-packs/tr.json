@@ -1,0 +1,691 @@
+{
+  "code": "tr",
+  "nativeName": "T\u00fcrk\u00e7e",
+  "isRtl": false,
+  "shortBadge": "TR",
+  "lettersBadge": "ABC",
+  "symbolsBadge": "?123",
+  "digits": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0"
+  ],
+  "version": 1,
+  "letters": [
+    [
+      {
+        "id": "k_0_0_113",
+        "label": "q",
+        "output": "q",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_1_119",
+        "label": "w",
+        "output": "w",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_2_101",
+        "label": "e",
+        "output": "e",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_3_114",
+        "label": "r",
+        "output": "r",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_4_116",
+        "label": "t",
+        "output": "t",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_5_121",
+        "label": "y",
+        "output": "y",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_6_117",
+        "label": "u",
+        "output": "u",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00fc"
+        ]
+      },
+      {
+        "id": "k_0_7_305",
+        "label": "\u0131",
+        "output": "\u0131",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_8_111",
+        "label": "o",
+        "output": "o",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00f6"
+        ]
+      },
+      {
+        "id": "k_0_9_112",
+        "label": "p",
+        "output": "p",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_10_287",
+        "label": "\u011f",
+        "output": "\u011f",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_11_252",
+        "label": "\u00fc",
+        "output": "\u00fc",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      }
+    ],
+    [
+      {
+        "id": "k_1_0_97",
+        "label": "a",
+        "output": "a",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_1_115",
+        "label": "s",
+        "output": "s",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u015f"
+        ]
+      },
+      {
+        "id": "k_1_2_100",
+        "label": "d",
+        "output": "d",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_3_102",
+        "label": "f",
+        "output": "f",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_4_103",
+        "label": "g",
+        "output": "g",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u011f"
+        ]
+      },
+      {
+        "id": "k_1_5_104",
+        "label": "h",
+        "output": "h",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_6_106",
+        "label": "j",
+        "output": "j",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_7_107",
+        "label": "k",
+        "output": "k",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_8_108",
+        "label": "l",
+        "output": "l",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_9_351",
+        "label": "\u015f",
+        "output": "\u015f",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_10_105",
+        "label": "i",
+        "output": "i",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u0131",
+          "\u00ee"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "k_2_0_122",
+        "label": "z",
+        "output": "z",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_1_120",
+        "label": "x",
+        "output": "x",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_2_99",
+        "label": "c",
+        "output": "c",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00e7"
+        ]
+      },
+      {
+        "id": "k_2_3_118",
+        "label": "v",
+        "output": "v",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_4_98",
+        "label": "b",
+        "output": "b",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_5_110",
+        "label": "n",
+        "output": "n",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_6_109",
+        "label": "m",
+        "output": "m",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_7_246",
+        "label": "\u00f6",
+        "output": "\u00f6",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_8_231",
+        "label": "\u00e7",
+        "output": "\u00e7",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      }
+    ]
+  ],
+  "shift": [
+    [
+      {
+        "id": "k_0_0_81",
+        "label": "Q",
+        "output": "Q",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_1_87",
+        "label": "W",
+        "output": "W",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_2_69",
+        "label": "E",
+        "output": "E",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_3_82",
+        "label": "R",
+        "output": "R",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_4_84",
+        "label": "T",
+        "output": "T",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_5_89",
+        "label": "Y",
+        "output": "Y",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_6_85",
+        "label": "U",
+        "output": "U",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00dc"
+        ]
+      },
+      {
+        "id": "k_0_7_73",
+        "label": "I",
+        "output": "I",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_8_79",
+        "label": "O",
+        "output": "O",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00d6"
+        ]
+      },
+      {
+        "id": "k_0_9_80",
+        "label": "P",
+        "output": "P",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_10_286",
+        "label": "\u011e",
+        "output": "\u011e",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_0_11_220",
+        "label": "\u00dc",
+        "output": "\u00dc",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      }
+    ],
+    [
+      {
+        "id": "k_1_0_65",
+        "label": "A",
+        "output": "A",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_1_83",
+        "label": "S",
+        "output": "S",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u015e"
+        ]
+      },
+      {
+        "id": "k_1_2_68",
+        "label": "D",
+        "output": "D",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_3_70",
+        "label": "F",
+        "output": "F",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_4_71",
+        "label": "G",
+        "output": "G",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u011e"
+        ]
+      },
+      {
+        "id": "k_1_5_72",
+        "label": "H",
+        "output": "H",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_6_74",
+        "label": "J",
+        "output": "J",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_7_75",
+        "label": "K",
+        "output": "K",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_8_76",
+        "label": "L",
+        "output": "L",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_9_350",
+        "label": "\u015e",
+        "output": "\u015e",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_1_10_73",
+        "label": "I",
+        "output": "I",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "I",
+          "\u00ce"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "k_2_0_90",
+        "label": "Z",
+        "output": "Z",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_1_88",
+        "label": "X",
+        "output": "X",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_2_67",
+        "label": "C",
+        "output": "C",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": [
+          "\u00c7"
+        ]
+      },
+      {
+        "id": "k_2_3_86",
+        "label": "V",
+        "output": "V",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_4_66",
+        "label": "B",
+        "output": "B",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_5_78",
+        "label": "N",
+        "output": "N",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_6_77",
+        "label": "M",
+        "output": "M",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_7_214",
+        "label": "\u00d6",
+        "output": "\u00d6",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      },
+      {
+        "id": "k_2_8_199",
+        "label": "\u00c7",
+        "output": "\u00c7",
+        "action": "CHAR",
+        "weight": 1.0,
+        "isFunctional": false,
+        "alternates": []
+      }
+    ]
+  ],
+  "topWords": [
+    "ve",
+    "bir",
+    "bu",
+    "da",
+    "de",
+    "icin",
+    "ile",
+    "cok",
+    "ne",
+    "ama",
+    "var",
+    "daha",
+    "kadar",
+    "en",
+    "gibi",
+    "mi",
+    "ben",
+    "sen",
+    "o",
+    "biz",
+    "siz",
+    "onlar",
+    "her",
+    "sey",
+    "sonra",
+    "once",
+    "iki",
+    "yeni",
+    "iyi",
+    "buyuk",
+    "kucuk",
+    "zaman",
+    "gun",
+    "yil",
+    "el",
+    "goz",
+    "yol",
+    "yer",
+    "su",
+    "ev",
+    "adam",
+    "kadin",
+    "cocuk",
+    "dunya",
+    "hayat",
+    "insan",
+    "merhaba",
+    "evet",
+    "hayir",
+    "tamam"
+  ]
+}
