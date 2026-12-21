@@ -1,11 +1,11 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-21",
+  "version": 3,
+  "updatedAt": "2026-12-22",
   "themes": [
     {
       "id": "classic_pure_day",
       "titleEn": "Pure Daylight Silk",
-      "titleAr": "حرير النهار النقي",
+      "titleAr": "\u062d\u0631\u064a\u0631 \u0627\u0644\u0646\u0647\u0627\u0631 \u0627\u0644\u0646\u0642\u064a",
       "category": "CLASSIC",
       "isPaid": false,
       "priceTag": "FREE",
@@ -21,7 +21,7 @@
     {
       "id": "classic_amoled_void",
       "titleEn": "Pure AMOLED Pitch",
-      "titleAr": "أسود AMOLED للبطارية",
+      "titleAr": "\u0623\u0633\u0648\u062f AMOLED \u0644\u0644\u0628\u0637\u0627\u0631\u064a\u0629",
       "category": "CLASSIC",
       "isPaid": false,
       "priceTag": "FREE",
@@ -37,7 +37,7 @@
     {
       "id": "classic_graphite_pro",
       "titleEn": "Graphite Studio",
-      "titleAr": "جرافيت الأعمال",
+      "titleAr": "\u062c\u0631\u0627\u0641\u064a\u062a \u0627\u0644\u0623\u0639\u0645\u0627\u0644",
       "category": "CLASSIC",
       "isPaid": false,
       "priceTag": "FREE",
@@ -53,7 +53,7 @@
     {
       "id": "classic_swiss_chronograph",
       "titleEn": "Swiss Chronograph",
-      "titleAr": "كرونوغراف سويسري",
+      "titleAr": "\u0643\u0631\u0648\u0646\u0648\u063a\u0631\u0627\u0641 \u0633\u0648\u064a\u0633\u0631\u064a",
       "category": "CLASSIC",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -69,7 +69,7 @@
     {
       "id": "classic_porcelain_blue",
       "titleEn": "Royal Porcelain",
-      "titleAr": "خزف أزرق فاخر",
+      "titleAr": "\u062e\u0632\u0641 \u0623\u0632\u0631\u0642 \u0641\u0627\u062e\u0631",
       "category": "CLASSIC",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -85,7 +85,7 @@
     {
       "id": "classic_espresso_leather",
       "titleEn": "Espresso Leather",
-      "titleAr": "جلد الإسبريسو",
+      "titleAr": "\u062c\u0644\u062f \u0627\u0644\u0625\u0633\u0628\u0631\u064a\u0633\u0648",
       "category": "CLASSIC",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -101,7 +101,7 @@
     {
       "id": "lux_pharaoh_lapis",
       "titleEn": "Pharaoh Lapis & Sun",
-      "titleAr": "لازورد وشمس الفراعنة",
+      "titleAr": "\u0644\u0627\u0632\u0648\u0631\u062f \u0648\u0634\u0645\u0633 \u0627\u0644\u0641\u0631\u0627\u0639\u0646\u0629",
       "category": "LUXURY",
       "isPaid": false,
       "priceTag": "FREE",
@@ -117,7 +117,7 @@
     {
       "id": "lux_ottoman_pearl",
       "titleEn": "Ottoman Pearl",
-      "titleAr": "لؤلؤ شرقي",
+      "titleAr": "\u0644\u0624\u0644\u0624 \u0634\u0631\u0642\u064a",
       "category": "LUXURY",
       "isPaid": false,
       "priceTag": "FREE",
@@ -133,7 +133,7 @@
     {
       "id": "lux_silver_moon",
       "titleEn": "Sterling Silver",
-      "titleAr": "فضة إسترليني",
+      "titleAr": "\u0641\u0636\u0629 \u0625\u0633\u062a\u0631\u0644\u064a\u0646\u064a",
       "category": "LUXURY",
       "isPaid": false,
       "priceTag": "FREE",
@@ -149,7 +149,7 @@
     {
       "id": "lux_damascus_gold",
       "titleEn": "Damascus Royal Gold",
-      "titleAr": "الذهب الدمشقي الملكي",
+      "titleAr": "\u0627\u0644\u0630\u0647\u0628 \u0627\u0644\u062f\u0645\u0634\u0642\u064a \u0627\u0644\u0645\u0644\u0643\u064a",
       "category": "LUXURY",
       "isPaid": true,
       "priceTag": "$0.99",
@@ -165,7 +165,7 @@
     {
       "id": "lux_kufic_emerald",
       "titleEn": "Kufic Jade & Obsidian",
-      "titleAr": "الأوبسيديان الكوفي واليشم",
+      "titleAr": "\u0627\u0644\u0623\u0648\u0628\u0633\u064a\u062f\u064a\u0627\u0646 \u0627\u0644\u0643\u0648\u0641\u064a \u0648\u0627\u0644\u064a\u0634\u0645",
       "category": "LUXURY",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -181,7 +181,7 @@
     {
       "id": "lux_imperial_ruby",
       "titleEn": "Imperial Ruby Velvet",
-      "titleAr": "مخمل الياقوت الإمبراطوري",
+      "titleAr": "\u0645\u062e\u0645\u0644 \u0627\u0644\u064a\u0627\u0642\u0648\u062a \u0627\u0644\u0625\u0645\u0628\u0631\u0627\u0637\u0648\u0631\u064a",
       "category": "LUXURY",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -197,7 +197,7 @@
     {
       "id": "cyber_matrix_pulse",
       "titleEn": "Matrix Green Pulse",
-      "titleAr": "نبض الماتريكس",
+      "titleAr": "\u0646\u0628\u0636 \u0627\u0644\u0645\u0627\u062a\u0631\u064a\u0643\u0633",
       "category": "CYBER",
       "isPaid": false,
       "priceTag": "FREE",
@@ -213,7 +213,7 @@
     {
       "id": "cyber_cobalt_grid",
       "titleEn": "Cobalt Circuit",
-      "titleAr": "دائرة الكوبالت",
+      "titleAr": "\u062f\u0627\u0626\u0631\u0629 \u0627\u0644\u0643\u0648\u0628\u0627\u0644\u062a",
       "category": "CYBER",
       "isPaid": false,
       "priceTag": "FREE",
@@ -229,7 +229,7 @@
     {
       "id": "cyber_carbon_racer",
       "titleEn": "Carbon Redline",
-      "titleAr": "كربون رياضي",
+      "titleAr": "\u0643\u0631\u0628\u0648\u0646 \u0631\u064a\u0627\u0636\u064a",
       "category": "CYBER",
       "isPaid": false,
       "priceTag": "FREE",
@@ -245,7 +245,7 @@
     {
       "id": "cyber_titanium_mech",
       "titleEn": "Titanium Mech Armor",
-      "titleAr": "درع التيتانيوم الميكانيكي",
+      "titleAr": "\u062f\u0631\u0639 \u0627\u0644\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645 \u0627\u0644\u0645\u064a\u0643\u0627\u0646\u064a\u0643\u064a",
       "category": "CYBER",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -261,7 +261,7 @@
     {
       "id": "cyber_tokyo_neon",
       "titleEn": "Tokyo Cyber Neon",
-      "titleAr": "نيون طوكيو المستقبلي",
+      "titleAr": "\u0646\u064a\u0648\u0646 \u0637\u0648\u0643\u064a\u0648 \u0627\u0644\u0645\u0633\u062a\u0642\u0628\u0644\u064a",
       "category": "CYBER",
       "isPaid": true,
       "priceTag": "$0.99",
@@ -277,7 +277,7 @@
     {
       "id": "cyber_cosmic_nebula",
       "titleEn": "Deep Space Nebula 3D",
-      "titleAr": "سديم الفضاء العميق 3D",
+      "titleAr": "\u0633\u062f\u064a\u0645 \u0627\u0644\u0641\u0636\u0627\u0621 \u0627\u0644\u0639\u0645\u064a\u0642 3D",
       "category": "CYBER",
       "isPaid": true,
       "priceTag": "$0.99",
@@ -293,7 +293,7 @@
     {
       "id": "nat_emerald_oasis",
       "titleEn": "Emerald Oasis 3D",
-      "titleAr": "واحة الزمرد 3D",
+      "titleAr": "\u0648\u0627\u062d\u0629 \u0627\u0644\u0632\u0645\u0631\u062f 3D",
       "category": "NATURE",
       "isPaid": false,
       "priceTag": "FREE",
@@ -309,7 +309,7 @@
     {
       "id": "nat_sinai_dunes",
       "titleEn": "Sinai Warm Dunes",
-      "titleAr": "رمال سيناء الدافئة",
+      "titleAr": "\u0631\u0645\u0627\u0644 \u0633\u064a\u0646\u0627\u0621 \u0627\u0644\u062f\u0627\u0641\u0626\u0629",
       "category": "NATURE",
       "isPaid": false,
       "priceTag": "FREE",
@@ -325,7 +325,7 @@
     {
       "id": "nat_ocean_breeze",
       "titleEn": "Mediterranean Breeze",
-      "titleAr": "نسيم البحر المتوسط",
+      "titleAr": "\u0646\u0633\u064a\u0645 \u0627\u0644\u0628\u062d\u0631 \u0627\u0644\u0645\u062a\u0648\u0633\u0637",
       "category": "NATURE",
       "isPaid": false,
       "priceTag": "FREE",
@@ -341,7 +341,7 @@
     {
       "id": "nat_aurora_borealis",
       "titleEn": "Arctic Aurora Glow",
-      "titleAr": "شفق القطب الساحر",
+      "titleAr": "\u0634\u0641\u0642 \u0627\u0644\u0642\u0637\u0628 \u0627\u0644\u0633\u0627\u062d\u0631",
       "category": "NATURE",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -357,7 +357,7 @@
     {
       "id": "nat_sakura_blossom",
       "titleEn": "Kyoto Sakura Silk",
-      "titleAr": "أزهار الساكورا",
+      "titleAr": "\u0623\u0632\u0647\u0627\u0631 \u0627\u0644\u0633\u0627\u0643\u0648\u0631\u0627",
       "category": "NATURE",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -373,7 +373,7 @@
     {
       "id": "nat_volcanic_amber",
       "titleEn": "Volcanic Amber",
-      "titleAr": "كهرمان بركاني",
+      "titleAr": "\u0643\u0647\u0631\u0645\u0627\u0646 \u0628\u0631\u0643\u0627\u0646\u064a",
       "category": "NATURE",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -389,7 +389,7 @@
     {
       "id": "calm_eye_slate",
       "titleEn": "Eye-Comfort Slate",
-      "titleAr": "الأردواز المريح للعين",
+      "titleAr": "\u0627\u0644\u0623\u0631\u062f\u0648\u0627\u0632 \u0627\u0644\u0645\u0631\u064a\u062d \u0644\u0644\u0639\u064a\u0646",
       "category": "CALM",
       "isPaid": false,
       "priceTag": "FREE",
@@ -405,7 +405,7 @@
     {
       "id": "calm_warm_paper",
       "titleEn": "Reading Parchment",
-      "titleAr": "ورق القراءة الدافئ",
+      "titleAr": "\u0648\u0631\u0642 \u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u062f\u0627\u0641\u0626",
       "category": "CALM",
       "isPaid": false,
       "priceTag": "FREE",
@@ -421,7 +421,7 @@
     {
       "id": "calm_nordic_mist",
       "titleEn": "Nordic Mist",
-      "titleAr": "ضباب الشمال الهادئ",
+      "titleAr": "\u0636\u0628\u0627\u0628 \u0627\u0644\u0634\u0645\u0627\u0644 \u0627\u0644\u0647\u0627\u062f\u0626",
       "category": "CALM",
       "isPaid": false,
       "priceTag": "FREE",
@@ -437,7 +437,7 @@
     {
       "id": "calm_lavender_dusk",
       "titleEn": "Lavender Dusk",
-      "titleAr": "غسق الخزامى",
+      "titleAr": "\u063a\u0633\u0642 \u0627\u0644\u062e\u0632\u0627\u0645\u0649",
       "category": "CALM",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -453,7 +453,7 @@
     {
       "id": "calm_mint_cream",
       "titleEn": "Matcha Mint Cream",
-      "titleAr": "كريمة الماتشا الهادئة",
+      "titleAr": "\u0643\u0631\u064a\u0645\u0629 \u0627\u0644\u0645\u0627\u062a\u0634\u0627 \u0627\u0644\u0647\u0627\u062f\u0626\u0629",
       "category": "CALM",
       "isPaid": true,
       "priceTag": "$0.49",
@@ -469,7 +469,7 @@
     {
       "id": "calm_midnight_ink",
       "titleEn": "Midnight Calligraphy Ink",
-      "titleAr": "حبر الخط الليلي",
+      "titleAr": "\u062d\u0628\u0631 \u0627\u0644\u062e\u0637 \u0627\u0644\u0644\u064a\u0644\u064a",
       "category": "CALM",
       "isPaid": true,
       "priceTag": "$0.79",
@@ -481,6 +481,102 @@
       "keyBorderHex": "#6366F1",
       "accentHex": "#A5B4FC",
       "textHex": "#EEF2FF"
+    },
+    {
+      "id": "arabesque_andalus_gold",
+      "titleEn": "Andalusian Royal Gold",
+      "titleAr": "\u0627\u0644\u0630\u0647\u0628 \u0627\u0644\u0623\u0646\u062f\u0644\u0633\u064a \u0627\u0644\u0645\u0644\u0643\u064a",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#0B132B",
+      "bgBottomHex": "#1C2541",
+      "keyFillHex": "#16213E",
+      "keyBorderHex": "#D4AF37",
+      "accentHex": "#F59E0B",
+      "textHex": "#FEF3C7"
+    },
+    {
+      "id": "arabesque_isfahan_turquoise",
+      "titleEn": "Isfahan Dome Turquoise",
+      "titleAr": "\u0627\u0644\u0641\u0633\u064a\u0641\u0633\u0627\u0621 \u0627\u0644\u0641\u064a\u0631\u0648\u0632\u064a\u0629",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#042F2E",
+      "bgBottomHex": "#115E59",
+      "keyFillHex": "#134E4A",
+      "keyBorderHex": "#2DD4BF",
+      "accentHex": "#5EEAD4",
+      "textHex": "#F0FDFA"
+    },
+    {
+      "id": "arabesque_damascus_pearl",
+      "titleEn": "Damascus Marble & Pearl",
+      "titleAr": "\u0627\u0644\u0631\u062e\u0627\u0645 \u0627\u0644\u062f\u0645\u0634\u0642\u064a \u0648\u0627\u0644\u0635\u062f\u0641",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#FEF3C7",
+      "bgBottomHex": "#FDE68A",
+      "keyFillHex": "#FFFBEB",
+      "keyBorderHex": "#B45309",
+      "accentHex": "#D97706",
+      "textHex": "#451A03"
+    },
+    {
+      "id": "arabesque_cairo_copper",
+      "titleEn": "Old Cairo Burnished Copper",
+      "titleAr": "\u0644\u064a\u0627\u0644\u064a \u0627\u0644\u0642\u0627\u0647\u0631\u0629 \u0627\u0644\u0646\u062d\u0627\u0633\u064a\u0629",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#1C1917",
+      "bgBottomHex": "#292524",
+      "keyFillHex": "#231F1E",
+      "keyBorderHex": "#EA580C",
+      "accentHex": "#FB923C",
+      "textHex": "#FFEDD5"
+    },
+    {
+      "id": "arabesque_mamluk_emerald",
+      "titleEn": "Mamluk Carved Emerald",
+      "titleAr": "\u0627\u0644\u0632\u0645\u0631\u062f \u0627\u0644\u0645\u0645\u0644\u0648\u0643\u064a",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#022C22",
+      "bgBottomHex": "#064E3B",
+      "keyFillHex": "#065F46",
+      "keyBorderHex": "#34D399",
+      "accentHex": "#FBBF24",
+      "textHex": "#ECFDF5"
+    },
+    {
+      "id": "arabesque_kufic_obsidian",
+      "titleEn": "Kufic Silver Obsidian",
+      "titleAr": "\u0627\u0644\u062e\u0637 \u0627\u0644\u0643\u0648\u0641\u064a \u0627\u0644\u0623\u0633\u0648\u062f",
+      "category": "ARABESQUE",
+      "isPaid": false,
+      "priceTag": "FREE",
+      "skuId": "",
+      "isNewDrop": true,
+      "bgTopHex": "#000000",
+      "bgBottomHex": "#09090B",
+      "keyFillHex": "#18181B",
+      "keyBorderHex": "#A1A1AA",
+      "accentHex": "#EAB308",
+      "textHex": "#FAFAFA"
     }
   ]
 }
